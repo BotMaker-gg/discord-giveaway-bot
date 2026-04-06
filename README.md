@@ -4,10 +4,6 @@ A free, open-source Discord giveaway bot with button-based entries, timed draws,
 
 Built with [BotMaker.gg](https://botmaker.gg) — the AI-powered Discord bot builder.
 
-## Try It Live
-
-Join the [demo server](https://discord.gg/PgSvVbgtsM) to see the giveaway bot in action before installing.
-
 ## Features
 
 - **Button-based entries** — Users click to enter, no reactions needed
@@ -174,7 +170,6 @@ MIT License — use it however you want.
 
 ## Links
 
-- [Demo Server](https://discord.gg/PgSvVbgtsM) — Try the bot live
 - [BotMaker.gg](https://botmaker.gg) — AI-powered Discord bot builder
 - [Clone this bot](https://botmaker.gg/bots) — One-click deploy, no coding required
 - [Discord.js Guide](https://discordjs.guide/) — Learn Discord bot development
